@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#091015">
+  <meta name="theme-color" content="#091422">
   <meta name="description" content="COSTABOTS. Consigue más citas y reservas para tu negocio. Elige COSTABOTS Restaurant para hostelería o Aura para peluquerías, barberías y centros de belleza.">
   <meta property="og:title" content="COSTABOTS | Citas y reservas para tu negocio">
   <meta property="og:description" content="Dos soluciones, según tu negocio: Restaurant para hostelería y Aura para belleza.">
@@ -18,47 +18,42 @@
     })();
   </script>
   <style>
-    :root{color-scheme:dark;--base:#091015;--text:#f6eee3;--muted:#c0c7ca;--bronze:#e1b379;--rose:#f6b8bf;font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    :root{color-scheme:dark;--base:#091422;--text:#f4f8ff;--muted:#b7c8de;--accent:#91c5ff;font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
     *{box-sizing:border-box}
-    body{margin:0;color:var(--text);background:radial-gradient(ellipse at 12% 83%,#aa692917,transparent 58%),radial-gradient(ellipse at 88% 84%,#7d445627,transparent 56%),var(--base)}
+    body{margin:0;color:var(--text);background:radial-gradient(ellipse at 50% 32%,#152e4c,transparent 70%),var(--base)}
     a{color:inherit;text-decoration:none}
-    .wrap{width:min(1020px,100% - clamp(28px,7vw,72px));margin-inline:auto}
+    .wrap{width:min(980px,100% - clamp(28px,7vw,72px));margin-inline:auto}
     .frame{min-height:100vh;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto}
-    .mast{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:clamp(12px,3vh,28px);border-bottom:1px solid #e8dfd326}
+    .mast{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:clamp(10px,2.4vh,23px);border-bottom:1px solid #bdd9ff2e}
     .mast-brand{display:flex;align-items:center;gap:7px;font-size:.86rem;font-weight:780;letter-spacing:.13em}.mast-logo{display:block;width:36px;height:36px}
     .mast-label{color:var(--muted);font-size:.68rem;font-weight:650;letter-spacing:.13em;text-transform:uppercase;text-align:right}
-    main{align-self:center;display:grid;gap:clamp(19px,4.2vh,46px);padding-block:clamp(18px,4vh,42px)}
+    main{align-self:center;display:grid;gap:clamp(20px,4vh,36px);padding-block:clamp(16px,4vh,38px)}
     .intro{text-align:center}
-    h1{max-width:16ch;margin:0 auto;font-size:clamp(2rem,6.8vw,4.8rem);line-height:1.04;letter-spacing:-.062em;font-weight:680;text-wrap:balance}
-    .intro p{margin:clamp(8px,2vh,15px) auto 0;color:var(--muted);font-size:clamp(.89rem,1.9vw,1.07rem)}
-    .paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,2vw,20px)}
-    .path{--accent:var(--bronze);--shade:#1e1914;position:relative;display:grid;align-content:space-between;gap:clamp(13px,3vh,27px);min-height:clamp(150px,27vh,255px);padding:clamp(17px,3.8vw,32px);border:1px solid color-mix(in srgb,var(--accent) 41%,transparent);border-radius:16px;background:linear-gradient(137deg,var(--shade),#10171c 94%);transition:border-color .2s,transform .2s}
-    .path-aura{--accent:var(--rose);--shade:#271922}
-    .path:hover{border-color:var(--accent);transform:translateY(-3px)}
-    .path:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
-    .path-head{display:flex;align-items:center;gap:clamp(11px,2vw,18px)}
-    .glyph{width:clamp(38px,5vw,56px);aspect-ratio:1;flex:none;display:grid;place-items:center;border:1px solid color-mix(in srgb,var(--accent) 36%,transparent);border-radius:12px;background:color-mix(in srgb,var(--accent) 8%,transparent);color:var(--accent)}
-    .glyph svg{width:56%;height:auto}
-    .sector{color:var(--accent);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;font-weight:730}
-    .path h2{margin:1px 0 0;font-size:clamp(1.38rem,3.3vw,2.2rem);line-height:1.08;letter-spacing:-.04em}
-    .path p{margin:0;color:#e3dcd8;font-size:clamp(.83rem,1.65vw,1.005rem);line-height:1.38}
-    .path-cta{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--accent);font-size:.83rem;font-weight:700}
-    .arrow{font-size:1.3em;line-height:1}
-    @media(max-width:540px){
+    h1{max-width:20ch;margin:0 auto;font-size:clamp(2rem,6.7vw,4.4rem);line-height:1.04;letter-spacing:-.052em;font-weight:710;text-wrap:balance}
+    .intro p{margin:clamp(10px,2vh,17px) auto 0;color:var(--muted);font-size:clamp(.95rem,2vw,1.12rem)}
+    .paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(9px,2vw,18px)}
+    .path{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:clamp(10px,2vw,16px);min-height:112px;padding:clamp(12px,2vw,20px);border:1px solid #38577b;border-radius:15px;background:#142941;transition:background .18s,border-color .18s}
+    .path:hover{border-color:var(--accent);background:#193553}
+    .path:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+    .glyph{width:clamp(35px,5vw,47px);aspect-ratio:1;display:grid;place-items:center;border:1px solid #486b92;border-radius:10px;background:#203d5d;color:var(--accent)}
+    .glyph svg{width:57%;height:auto}
+    .path-copy{min-width:0}
+    .sector{color:var(--accent);font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;font-weight:730}
+    .path h2{margin:1px 0 0;font-size:clamp(1.02rem,2.6vw,1.43rem);line-height:1.15;letter-spacing:-.021em}
+    .path p{margin:4px 0 0;color:var(--muted);font-size:clamp(.78rem,1.55vw,.9rem);line-height:1.33}
+    .arrow{color:var(--accent);font-size:1.2rem;line-height:1}
+    @media(max-width:620px){
       .paths{grid-template-columns:1fr}
-      .path{min-height:0;padding:13px 15px;gap:6px;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;border-radius:12px}
-      .path-head{grid-column:1/-1}
-      .path p{grid-column:1/-1;padding-right:24px}
-      .path-cta{grid-column:2;grid-row:1;align-self:center;pointer-events:none}
-      .path-cta .cta-label{display:none}
-      .glyph{width:34px;border-radius:8px}
+      .path{min-height:94px;border-radius:12px}
+      .glyph{border-radius:8px}
     }
-    @media(max-height:590px) and (max-width:540px){
-      .mast{padding-block:10px}
-      main{padding-block:14px;gap:17px}
-      .path{padding-block:11px}
+    @media(max-height:590px) and (max-width:620px){
+      .mast{padding-block:8px}
+      main{padding-block:8px;gap:12px}
+      h1{font-size:clamp(1.7rem,6.1vw,2.4rem)}
+      .path{min-height:84px;padding:8px 10px}
     }
-    @media(prefers-reduced-motion:reduce){.path{transition:none}.path:hover{transform:none}}
+    @media(prefers-reduced-motion:reduce){.path{transition:none}}
   </style>
 <link rel="stylesheet" href="/public/analytics/consent.css">
 <script defer src="/public/analytics/consent.js"></script>
@@ -72,24 +67,26 @@
     <main>
       <div class="intro">
         <h1>Consigue más citas y reservas para tu negocio.</h1>
-        <p>Dos soluciones. Elige la tuya.</p>
+        <p>¿Qué tipo de negocio tienes?</p>
       </div>
       <nav class="paths" aria-label="Soluciones de COSTABOTS">
-        <a class="path path-restaurant" href="/restaurant/" aria-labelledby="restaurant-title" aria-describedby="restaurant-desc">
-          <div class="path-head">
+        <a class="path" href="/restaurant/" aria-labelledby="restaurant-title" aria-describedby="restaurant-desc">
             <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h16M6 17a6 6 0 0 1 12 0m-6-6V9m-1 0h2M3 20h18"/></svg></span>
-            <div><div class="sector">Hostelería</div><h2 id="restaurant-title">Restaurant</h2></div>
+          <div class="path-copy">
+            <div class="sector">CostaBots Restaurant</div>
+            <h2 id="restaurant-title">Tengo un restaurante</h2>
+            <p id="restaurant-desc">Reservas de mesa y gestión de sala</p>
           </div>
-          <p id="restaurant-desc">Reservas de mesa y gestión de sala para restaurantes y hoteles.</p>
-          <div class="path-cta" aria-hidden="true"><span class="cta-label">Explorar Restaurant</span><span class="arrow">→</span></div>
+          <span class="arrow" aria-hidden="true">→</span>
         </a>
-        <a class="path path-aura" href="/aura/" aria-labelledby="aura-title" aria-describedby="aura-desc">
-          <div class="path-head">
+        <a class="path" href="/aura/" aria-labelledby="aura-title" aria-describedby="aura-desc">
             <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5c.6 4.7 2.5 6.6 7.2 7.2-4.7.6-6.6 2.5-7.2 7.3-.6-4.8-2.5-6.7-7.2-7.3 4.7-.6 6.6-2.5 7.2-7.2ZM18.8 15.3v5.2m-2.6-2.6h5.2"/></svg></span>
-            <div><div class="sector">Belleza</div><h2 id="aura-title">Aura</h2></div>
+          <div class="path-copy">
+            <div class="sector">Aura</div>
+            <h2 id="aura-title">Tengo un negocio de belleza</h2>
+            <p id="aura-desc">Citas para peluquerías, barberías y centros de uñas</p>
           </div>
-          <p id="aura-desc">Citas y agenda para peluquerías, barberías y centros de uñas y belleza.</p>
-          <div class="path-cta" aria-hidden="true"><span class="cta-label">Explorar Aura</span><span class="arrow">→</span></div>
+          <span class="arrow" aria-hidden="true">→</span>
         </a>
       </nav>
     </main>
