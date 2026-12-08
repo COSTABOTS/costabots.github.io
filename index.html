@@ -53,21 +53,32 @@
     .sector{font-size:.54rem;line-height:1.2}
     .path h2{margin:2px 0 0;font-size:clamp(1rem,2.5vw,1.24rem);line-height:1.08;letter-spacing:-.012em}
     .path p{margin:3px 0 0;color:var(--muted);font-size:clamp(.71rem,1.55vw,.84rem);line-height:1.24}
-    .arrow{color:var(--gold);font-size:1.25rem;line-height:1}
+    .path-cta{color:var(--gold);font-size:.77rem;line-height:1.2;font-weight:700;white-space:nowrap;display:inline-flex;align-items:center;gap:5px}
+    .path-cta span{font-size:1.05rem}
+    .path--aura{background:linear-gradient(120deg,#223739,#1b2b30)}
+    .path--aura .sector,.path--aura .path-cta,.path--aura .glyph{color:#c7e0ca}
+    .path--aura .glyph{border-color:#b1d0b160;background:#b1d0b112}
+    .path--aura:hover{background:#2c4342;border-color:#c7e0ca}
+    .path--aura:focus-visible{outline-color:#c7e0ca}
     @media(max-width:700px){
-      main{padding-block:clamp(10px,2.4vh,20px);gap:clamp(10px,2.6vh,21px)}
+      main{align-self:start;padding-block:clamp(7px,1.8vh,14px);gap:clamp(9px,2.35vh,18px)}
       .hero{grid-template-columns:1fr;gap:13px}
       .paths{grid-template-columns:1fr}
       .scene{height:clamp(145px,26vh,229px);border-radius:14px}
+      .scene img{transform:scale(1.07);transform-origin:60% 48%}
       .intro p.lead{max-width:none}
       h1{font-size:clamp(2.24rem,8vw,3.6rem)}
+    }
+    @media(max-width:365px){
+      .path{grid-template-columns:auto minmax(0,1fr);column-gap:8px;row-gap:3px}
+      .path-cta{grid-column:2}
     }
     @media(max-height:590px) and (max-width:700px){
       .mast{padding-block:4px}
       main{padding-block:6px;gap:8px}
       .hero{gap:9px}
       .kicker{display:none}
-      .scene{height:119px}
+      .scene{height:113px}
       .path{min-height:53px;padding-block:5px}
       .frame footer .cb-analytics-footer{padding-block:3px}
     }
@@ -87,7 +98,7 @@
         <div class="intro">
           <p class="kicker">Para restaurantes y belleza</p>
           <h1 id="headline">Reservas online.<span>Sin dejar de atender.</span></h1>
-          <p class="lead">Tus clientes eligen hora. Tú gestionas las citas y reservas desde el móvil.</p>
+          <p class="lead">Tus clientes reservan desde su móvil. Tú organizas la agenda sin interrumpir el servicio.</p>
         </div>
         <figure class="scene">
           <img src="/public/site/portada/recepcion-costabots.webp" alt="" width="1200" height="800" fetchpriority="high">
@@ -98,23 +109,23 @@
         </figure>
       </section>
       <nav class="paths" aria-label="Soluciones de COSTABOTS">
-        <a class="path" href="/restaurant/" aria-labelledby="restaurant-title" aria-describedby="restaurant-desc">
+        <a class="path" href="/restaurant/" aria-labelledby="restaurant-title restaurant-cta" aria-describedby="restaurant-desc">
             <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h16M6 17a6 6 0 0 1 12 0m-6-6V9m-1 0h2M3 20h18"/></svg></span>
           <div class="path-copy">
             <div class="sector">CostaBots Restaurant</div>
             <h2 id="restaurant-title">Restaurantes</h2>
-            <p id="restaurant-desc">Reservas de mesa y gestión de sala</p>
+            <p id="restaurant-desc">Reservas, mesas y turnos en una agenda.</p>
           </div>
-          <span class="arrow" aria-hidden="true">→</span>
+          <span class="path-cta" id="restaurant-cta">Ver Restaurant <span aria-hidden="true">→</span></span>
         </a>
-        <a class="path" href="/aura/" aria-labelledby="aura-title" aria-describedby="aura-desc">
+        <a class="path path--aura" href="/aura/" aria-labelledby="aura-title aura-cta" aria-describedby="aura-desc">
             <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5c.6 4.7 2.5 6.6 7.2 7.2-4.7.6-6.6 2.5-7.2 7.3-.6-4.8-2.5-6.7-7.2-7.3 4.7-.6 6.6-2.5 7.2-7.2ZM18.8 15.3v5.2m-2.6-2.6h5.2"/></svg></span>
           <div class="path-copy">
             <div class="sector">Aura</div>
             <h2 id="aura-title">Belleza</h2>
-            <p id="aura-desc">Peluquerías, barberías y uñas</p>
+            <p id="aura-desc">Citas para peluquerías, barberías y uñas.</p>
           </div>
-          <span class="arrow" aria-hidden="true">→</span>
+          <span class="path-cta" id="aura-cta">Conocer Aura <span aria-hidden="true">→</span></span>
         </a>
       </nav>
     </main>
