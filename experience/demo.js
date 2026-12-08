@@ -60,6 +60,7 @@
     reservation = { day: days[Number(date.value)].label, size: guests.value, hour: time.value, source: channel, ref:'BRUMA-DEMO-' + String(++sequence).padStart(3, '0'), status:'Confirmada' };
     render();
     get('demo-jump').focus({preventScroll:true});
+    document.dispatchEvent(new CustomEvent('cb:restaurant-demo-complete', { detail: channel }));
   });
   reset.addEventListener('click', () => { reservation = null; render(); date.focus(); });
   const setStatus = status => { if (reservation?.status !== 'Confirmada') return; reservation.status = status; render(); get('demo-status').tabIndex = -1; get('demo-status').focus({preventScroll:true}); };
