@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#091422">
-  <meta name="description" content="COSTABOTS. Consigue más citas y reservas para tu negocio. Elige COSTABOTS Restaurant para hostelería o Aura para peluquerías, barberías y centros de belleza.">
+  <meta name="description" content="Reservas de mesa y gestión de sala con CostaBots Restaurant. Citas y agenda para peluquerías, barberías y uñas con Aura. Gestiona desde el móvil.">
   <meta property="og:title" content="COSTABOTS | Citas y reservas para tu negocio">
   <meta property="og:description" content="Dos soluciones, según tu negocio: Restaurant para hostelería y Aura para belleza.">
   <meta property="og:url" content="https://costabots.com/">
@@ -17,52 +17,59 @@
       if (restaurant.has(location.hash)) location.replace('/restaurant/' + location.search + location.hash);
     })();
   </script>
+  <link rel="stylesheet" href="/public/brand/fonts/fonts.css">
   <style>
-    :root{color-scheme:dark;--base:#091422;--ink:#f4f8ff;--muted:#b7c8de;--accent:#a1cdff;font:16px/1.45 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    :root{color-scheme:dark;--base:#0a1422;--ink:#faf3e6;--muted:#c1cdde;--gold:#e4c797;--brd:#a7bec633;font:16px/1.45 'DM Sans',system-ui,sans-serif}
     *{box-sizing:border-box}
-    body{margin:0;color:var(--ink);background:radial-gradient(ellipse at 50% 20%,#193956 0,transparent 69%),var(--base)}
+    body{margin:0;color:var(--ink);background:radial-gradient(ellipse at 70% 15%,#1d3349,transparent 58%),var(--base)}
     a{color:inherit;text-decoration:none}
-    .wrap{width:min(1040px,100% - clamp(24px,6vw,68px));margin-inline:auto}
+    .wrap{width:min(1120px,100% - clamp(24px,6.6vw,82px));margin-inline:auto}
     .frame{min-height:100vh;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto}
-    .mast{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:clamp(7px,2vh,17px) 0;border-bottom:1px solid #bdd9ff2b}
-    .mast-brand{display:flex;align-items:center;gap:8px;font-size:.81rem;font-weight:780;letter-spacing:.14em}.mast-logo{display:block;width:34px;height:34px}
-    .mast-label{font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;text-align:right;font-weight:700;color:var(--muted)}
-    main{align-self:center;display:grid;gap:clamp(12px,2.7vh,26px);padding:clamp(13px,3vh,28px) 0}
-    .intro{text-align:center}
-    h1{max-width:100%;margin:0 auto;font-size:clamp(1.32rem,5.8vw,3.8rem);line-height:1.04;letter-spacing:-.05em;font-weight:725;text-wrap:balance}
-    h1 span{display:block;color:#a8cdf1}
-    .intro p{margin:clamp(7px,1.3vh,14px) 0 0;color:var(--muted);font-size:clamp(.79rem,2.05vw,1.02rem)}
-    .flow{max-width:750px;width:100%;margin:0 auto;border:1px solid #4d719840;border-radius:20px;padding:clamp(9px,2vw,17px);background:linear-gradient(145deg,#193651,#101f35);box-shadow:0 12px 40px #01081144}
-    .flow figcaption{color:#c3d6ec;font-size:.59rem;line-height:1.15;font-weight:750;letter-spacing:.13em;text-transform:uppercase;margin-bottom:clamp(7px,1.4vw,14px);text-align:center}
-    .screens{display:grid;grid-template-columns:minmax(0,1fr) clamp(22px,6vw,56px) minmax(0,1fr);align-items:end}
-    .screen-label{font-size:clamp(.66rem,1.65vw,.88rem);font-weight:730;margin:0 0 5px;color:#e3effe}
-    .ui{min-width:0;background:#f6f9ff;color:#152943;border-radius:10px;padding:clamp(6px,1.9vw,13px);box-shadow:0 6px 12px #020a1744;border:1px solid #fff9}
-    .ui-head{display:flex;align-items:center;gap:4px;line-height:1;white-space:nowrap;font-size:clamp(.64rem,1.8vw,.94rem);font-weight:810;margin-bottom:clamp(6px,1.4vw,12px)}
-    .ui-head svg{width:1em;height:1em;flex:none;color:#3b5e89}
-    .ui-line{min-height:clamp(32px,8vw,48px);display:flex;align-items:center;justify-content:space-between;gap:3px;padding:4px clamp(4px,1.1vw,8px);border-radius:6px;background:#e6eefb;font-size:clamp(.65rem,1.9vw,.94rem);line-height:1.1}
-    .ui-line strong{font-variant-numeric:tabular-nums;white-space:nowrap}
-    .ui-line small{font-size:.86em;color:#3d5573}
-    .agenda .ui-line{background:#e5f1eb;border-left:2px solid #42785d}
-    .state{display:inline-flex;align-items:center;gap:2px;white-space:nowrap;color:#2d5a41;font-size:clamp(.57rem,1.5vw,.78rem);font-weight:780}
-    .state svg{width:1em;height:1em}
-    .flow-arrow{color:#a1cdff;display:grid;place-items:center;align-self:stretch;padding-top:16px}
-    .flow-arrow svg{width:clamp(16px,4vw,30px);height:auto}
-    .paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(7px,1.7vw,15px);max-width:750px;width:100%;margin:0 auto}
-    .path{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:clamp(8px,2vw,14px);padding:clamp(8px,2vw,16px);min-height:68px;border:1px solid #3e6083;border-radius:12px;background:#142941;transition:background .18s,border-color .18s}
-    .path:hover{border-color:var(--accent);background:#193553}
-    .path:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-    .glyph{width:clamp(31px,5vw,41px);aspect-ratio:1;display:grid;place-items:center;border:1px solid #486b92;border-radius:8px;background:#203d5d;color:var(--accent)}
-    .glyph svg{width:58%;height:auto}.path-copy{min-width:0}
-    .sector{color:var(--accent);font-size:.56rem;letter-spacing:.1em;text-transform:uppercase;font-weight:730}
-    .path h2{margin:1px 0 0;font-size:clamp(1rem,2.5vw,1.26rem);line-height:1.08;letter-spacing:-.015em}
-    .path p{margin:3px 0 0;color:var(--muted);font-size:clamp(.72rem,1.55vw,.84rem);line-height:1.2}
-    .arrow{color:var(--accent);font-size:1.2rem;line-height:1}
-    @media(max-width:620px){.paths{grid-template-columns:1fr}}
-    @media(max-height:500px) and (max-width:620px){
-      .mast{padding-block:5px}
-      main{padding-block:7px;gap:9px}
-      .path{min-height:61px;padding-block:6px}
-      .frame footer .cb-analytics-footer{padding-block:4px}
+    .mast{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:clamp(7px,2vh,18px) 0;border-bottom:1px solid var(--brd)}
+    .mast-brand{display:flex;align-items:center;gap:7px;letter-spacing:.15em;font-size:.81rem;font-weight:700}
+    .mast-logo{width:34px;height:34px;display:block}
+    .mast-label,.kicker,.sector{text-transform:uppercase;letter-spacing:.13em;font-weight:700;font-size:.64rem;color:var(--gold)}
+    .mast-label{text-align:right}
+    main{align-self:center;display:grid;gap:clamp(12px,3.8vh,38px);padding:clamp(12px,4vh,40px) 0}
+    .hero{display:grid;grid-template-columns:1fr 1.07fr;align-items:center;gap:clamp(16px,4vw,60px)}
+    .kicker{display:flex;align-items:center;gap:7px;margin:0 0 9px}
+    .kicker:before{content:"";width:20px;height:1px;background:var(--gold)}
+    h1{font:600 clamp(2.35rem,5.7vw,5.05rem)/.87 'Cormorant Garamond',Georgia,serif;letter-spacing:-.043em;margin:0;text-wrap:balance}
+    h1 span{display:block;color:var(--gold)}
+    .intro p.lead{margin:clamp(8px,2.1vh,18px) 0 0;color:var(--muted);max-width:37ch;font-size:clamp(.83rem,2vw,1.12rem);line-height:1.38}
+    .scene{margin:0;position:relative;isolation:isolate;overflow:hidden;height:clamp(240px,45vh,460px);border-radius:20px;border:1px solid #d5b78b59;background:#1a222e;box-shadow:0 20px 70px #02070c66}
+    .scene img{height:100%;width:100%;object-fit:cover;object-position:58% 49%;display:block}
+    .scene:after{content:"";position:absolute;inset:0;background:linear-gradient(12deg,#09121bd9,transparent 57%);pointer-events:none}
+    .scene figcaption{position:absolute;z-index:1;bottom:clamp(9px,2vw,23px);left:clamp(9px,2vw,23px);display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:10px;background:#fcf4e8;color:#182633;box-shadow:0 4px 16px #0005;font-size:clamp(.71rem,1.9vw,.94rem);font-weight:700;line-height:1.15}
+    .scene figcaption small{display:block;color:#4b5c62;font-size:.84em;font-weight:500;margin-top:3px}
+    .check{width:clamp(23px,3vw,31px);aspect-ratio:1;flex:none;display:grid;place-items:center;background:#e1eade;color:#345f4a;border-radius:50%}
+    .check svg{width:65%;height:auto}
+    .paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,2vw,17px)}
+    .path{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:clamp(8px,2vw,15px);padding:clamp(8px,2vw,16px);min-height:65px;border:1px solid #b5c6e043;border-radius:12px;background:linear-gradient(120deg,#1b3045,#152436);transition:background .18s,border-color .18s}
+    .path:hover{border-color:var(--gold);background:#253d54}
+    .path:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+    .glyph{width:clamp(30px,5vw,41px);aspect-ratio:1;display:grid;place-items:center;border:1px solid #dbc09158;border-radius:8px;background:#dcc39911;color:var(--gold)}
+    .glyph svg{width:57%;height:auto}.path-copy{min-width:0}
+    .sector{font-size:.54rem;line-height:1.2}
+    .path h2{margin:2px 0 0;font-size:clamp(1rem,2.5vw,1.24rem);line-height:1.08;letter-spacing:-.012em}
+    .path p{margin:3px 0 0;color:var(--muted);font-size:clamp(.71rem,1.55vw,.84rem);line-height:1.24}
+    .arrow{color:var(--gold);font-size:1.25rem;line-height:1}
+    @media(max-width:700px){
+      main{padding-block:clamp(10px,2.4vh,20px);gap:clamp(10px,2.6vh,21px)}
+      .hero{grid-template-columns:1fr;gap:13px}
+      .paths{grid-template-columns:1fr}
+      .scene{height:clamp(145px,26vh,229px);border-radius:14px}
+      .intro p.lead{max-width:none}
+      h1{font-size:clamp(2.24rem,8vw,3.6rem)}
+    }
+    @media(max-height:590px) and (max-width:700px){
+      .mast{padding-block:4px}
+      main{padding-block:6px;gap:8px}
+      .hero{gap:9px}
+      .kicker{display:none}
+      .scene{height:119px}
+      .path{min-height:53px;padding-block:5px}
+      .frame footer .cb-analytics-footer{padding-block:3px}
     }
     @media(prefers-reduced-motion:reduce){.path{transition:none}}
   </style>
@@ -73,33 +80,23 @@
   <div class="frame wrap">
     <header class="mast">
       <div class="mast-brand"><img class="mast-logo" src="/public/brand/costabots-logo.png" width="36" height="36" alt="">COSTABOTS</div>
-      <span class="mast-label">Reservas online</span>
+      <span class="mast-label">Citas y reservas</span>
     </header>
     <main>
-      <div class="intro">
-        <h1>Tus clientes reservan online. <span>Tú lo gestionas desde el móvil.</span></h1>
-        <p>Reservas de mesa y citas de belleza.</p>
-      </div>
-      <figure class="flow">
-        <figcaption>Así funciona · Ejemplo de Restaurant</figcaption>
-        <div class="screens">
-          <div class="screen">
-            <p class="screen-label">Así reserva tu cliente</p>
-            <div class="ui">
-              <div class="ui-head"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 17h16M6 17a6 6 0 0 1 12 0m-6-6V9m-1 0h2M3 20h18"/></svg>Reserva en Bruma</div>
-              <div class="ui-line"><strong>19:30</strong><small>2 personas</small></div>
-            </div>
-          </div>
-          <div class="flow-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></div>
-          <div class="screen agenda">
-            <p class="screen-label">Así lo ves tú</p>
-            <div class="ui">
-              <div class="ui-head"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M8 3v5m8-5v5M4 11h16"/></svg>Agenda de Bruma</div>
-              <div class="ui-line"><strong>19:30</strong><span class="state"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="m3 8 3 3 7-7"/></svg>Confirmada</span></div>
-            </div>
-          </div>
+      <section class="hero" aria-labelledby="headline">
+        <div class="intro">
+          <p class="kicker">Para restaurantes y belleza</p>
+          <h1 id="headline">Reservas online.<span>Sin dejar de atender.</span></h1>
+          <p class="lead">Tus clientes eligen hora. Tú gestionas las citas y reservas desde el móvil.</p>
         </div>
-      </figure>
+        <figure class="scene">
+          <img src="/public/site/portada/recepcion-costabots.webp" alt="" width="1200" height="800" fetchpriority="high">
+          <figcaption>
+            <span class="check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg></span>
+            <span>Reserva confirmada<small>19:30 · En tu agenda · Ejemplo</small></span>
+          </figcaption>
+        </figure>
+      </section>
       <nav class="paths" aria-label="Soluciones de COSTABOTS">
         <a class="path" href="/restaurant/" aria-labelledby="restaurant-title" aria-describedby="restaurant-desc">
             <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h16M6 17a6 6 0 0 1 12 0m-6-6V9m-1 0h2M3 20h18"/></svg></span>
@@ -115,7 +112,7 @@
           <div class="path-copy">
             <div class="sector">Aura</div>
             <h2 id="aura-title">Belleza</h2>
-            <p id="aura-desc">Agenda para peluquerías, barberías y uñas</p>
+            <p id="aura-desc">Peluquerías, barberías y uñas</p>
           </div>
           <span class="arrow" aria-hidden="true">→</span>
         </a>
