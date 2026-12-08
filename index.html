@@ -55,13 +55,8 @@
     .path p{margin:3px 0 0;color:var(--muted);font-size:clamp(.71rem,1.55vw,.84rem);line-height:1.24}
     .path-cta{color:var(--gold);font-size:.77rem;line-height:1.2;font-weight:700;white-space:nowrap;display:inline-flex;align-items:center;gap:5px}
     .path-cta span{font-size:1.05rem}
-    .path--aura{background:linear-gradient(120deg,#223739,#1b2b30)}
-    .path--aura .sector,.path--aura .path-cta,.path--aura .glyph{color:#c7e0ca}
-    .path--aura .glyph{border-color:#b1d0b160;background:#b1d0b112}
-    .path--aura:hover{background:#2c4342;border-color:#c7e0ca}
-    .path--aura:focus-visible{outline-color:#c7e0ca}
     @media(max-width:700px){
-      main{align-self:start;padding-block:clamp(7px,1.8vh,14px);gap:clamp(9px,2.35vh,18px)}
+      main{align-self:start;margin-top:clamp(0px,calc((100svh - 535px)*.16),22px);padding-block:clamp(7px,1.8vh,14px);gap:clamp(9px,2.35vh,18px)}
       .hero{grid-template-columns:1fr;gap:13px}
       .paths{grid-template-columns:1fr}
       .scene{height:clamp(145px,26vh,229px);border-radius:14px}
@@ -118,7 +113,7 @@
           </div>
           <span class="path-cta" id="restaurant-cta">Ver Restaurant <span aria-hidden="true">→</span></span>
         </a>
-        <a class="path path--aura" href="/aura/" aria-labelledby="aura-title aura-cta" aria-describedby="aura-desc">
+        <a class="path" href="/aura/" aria-labelledby="aura-title aura-cta" aria-describedby="aura-desc">
             <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5c.6 4.7 2.5 6.6 7.2 7.2-4.7.6-6.6 2.5-7.2 7.3-.6-4.8-2.5-6.7-7.2-7.3 4.7-.6 6.6-2.5 7.2-7.2ZM18.8 15.3v5.2m-2.6-2.6h5.2"/></svg></span>
           <div class="path-copy">
             <div class="sector">Aura</div>
