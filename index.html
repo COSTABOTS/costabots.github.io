@@ -71,12 +71,17 @@
     }
     @media(max-height:590px) and (max-width:700px){
       .mast{padding-block:4px}
-      main{padding-block:6px;gap:8px}
+      main{padding-block:4px;gap:6px}
       .hero{gap:9px}
       .kicker{display:none}
-      .scene{height:113px}
+      .scene{height:108px}
       .path{min-height:53px;padding-block:5px}
       .frame footer .cb-analytics-footer{padding-block:3px}
+    }
+    @media(max-height:500px) and (max-width:365px){
+      .hero{gap:7px}
+      .scene{height:102px}
+      .paths{gap:6px}
     }
     @media(prefers-reduced-motion:reduce){.path{transition:none}}
   </style>
