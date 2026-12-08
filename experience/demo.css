@@ -1,0 +1,32 @@
+[hidden] { display:none !important }
+.demo-book { padding:clamp(16px,4vw,25px); background:#101a23; border:1px solid var(--line); margin-top:1.2rem }
+.demo-book h2 { color:var(--cream); font-size:clamp(1.3rem,4vw,1.8rem); margin:0 }
+.demo-book p { color:var(--muted); line-height:1.45 }
+.demo-book .button { margin:12px 0 0 }
+.demo-inputs { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; max-width:32rem }
+.demo-inputs label { display:grid; gap:5px; font-size:.84rem; min-width:0 }
+.demo-inputs select { min-height:44px; width:100%; font:inherit; border:1px solid var(--line); border-radius:3px; padding:6px; background:#0a121b; color:var(--cream) }
+.demo-book button,.demo-agenda button { background:transparent; color:var(--cream); cursor:pointer; font:inherit }
+.demo-book .primary { background:var(--gold); color:#111; font-weight:700 }
+.demo-book .button:disabled { opacity:.64; cursor:default; transform:none }
+#demo-jump { color:var(--cyan); text-decoration:underline; display:inline-block; padding:.45rem 0 }
+#agenda { scroll-margin-top:94px }
+.demo-agenda { padding:clamp(16px,4vw,28px); background:var(--surface); border:1px solid var(--line); max-width:49rem }
+.demo-badge { color:var(--gold); font-size:.76rem; margin:0 }
+.demo-rows { list-style:none; margin:1rem 0 0; padding:0 }
+.demo-rows li { margin:0; border-top:1px solid var(--line); padding:14px 0; display:flex; flex-wrap:wrap; gap:.6rem; align-items:start; justify-content:space-between }
+.demo-rows small { display:block; margin-top:.3rem; color:var(--muted) }
+.demo-status { border:1px solid var(--line); padding:.3rem .6rem; color:var(--cyan); font-size:.78rem; border-radius:999px }
+.demo-agenda .actions { margin-top:.6rem }
+#demo-ops-result:empty,#demo-result:empty { margin:0 }
+#demo-ops-result { margin-bottom:0; color:var(--cyan) }
+.wa-avatar span { font-weight:800; color:var(--cream) }
+:focus-visible { outline:2px solid var(--cyan); outline-offset:3px }
+@media (max-width:460px){
+  .demo-inputs { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .demo-inputs label:first-child { grid-column:1/-1 }
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
+.feedback-submit { width:100%; min-height:44px; margin-top:12px; border:0; border-radius:8px; background:#075e54; color:#fff; font:inherit; font-weight:700; cursor:pointer }
+.feedback-submit:disabled { opacity:.45; cursor:not-allowed }
+.wa-avatar { background:#13483f }
